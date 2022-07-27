@@ -1,5 +1,4 @@
 <h1>Project Creators:</h1>
-<hr />
 <ol>
   <li>
     <a href="https://github.com/Majumder99">Sourav Majumder</a>
@@ -10,7 +9,6 @@
 </ol>
 
 <h1>Project Main Pages:</h1>
-<hr />
 <br />
 <a
   href="https://github.com/Majumder99/KEEP_FIT/blob/main/images/Project_UML.png"
