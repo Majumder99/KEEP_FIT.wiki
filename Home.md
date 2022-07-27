@@ -1,9 +1,4 @@
-<h1>Project Creator:</h1> 
-<hr>
-<ol>
-<li>[Sourav Majumder](https://github.com/Majumder99)</li>
-<li>[Tajmilur Rahman](https://github.com/Tajmilur98)</li>
-</ol>
+
 
 <h1>Project Main Pages:</h1>
 <hr>
