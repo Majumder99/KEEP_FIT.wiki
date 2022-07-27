@@ -1,4 +1,13 @@
-Welcome to the KEEP_FIT wiki!
+Project Creator: 
+<hr>
+<ol>
+<li>[Sourav Majumder](https://github.com/Majumder99)</li>
+<li>[Tajmilur Rahman](https://github.com/Tajmilur98)</li>
+</ol>
+<hr>
+
+Project Main Pages:
+<hr>
 <br>
 [UML Design](https://github.com/Majumder99/KEEP_FIT/blob/main/images/Project_UML.png)
 <br>
