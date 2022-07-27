@@ -1,12 +1,11 @@
-Project Creator: 
+<h1>Project Creator:</h1> 
 <hr>
 <ol>
 <li>[Sourav Majumder](https://github.com/Majumder99)</li>
 <li>[Tajmilur Rahman](https://github.com/Tajmilur98)</li>
 </ol>
-<hr>
 
-Project Main Pages:
+<h1>Project Main Pages:</h1>
 <hr>
 <br>
 [UML Design](https://github.com/Majumder99/KEEP_FIT/blob/main/images/Project_UML.png)
